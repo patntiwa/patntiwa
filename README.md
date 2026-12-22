@@ -1,9 +1,9 @@
 <h1 align="center">Longchy Ntiwa Patrick</h1>
-<p align="center">Full-Stack Web Developer &amp; IT Technician — Douala, Cameroon</p>
+<p align="center">Full-Stack Web Developer &amp; IT Technician - Douala, Cameroon</p>
 
 ###
 
-I build and maintain websites, WooCommerce stores and custom web applications for small businesses. I also handle the infrastructure side — hosting, DNS, email, server issues — so my clients have one person to call instead of three.
+I build and maintain websites, WooCommerce stores and custom web applications for small businesses. I also handle the infrastructure side - hosting, DNS, email, server issues - so my clients have one person to call instead of three.
 
 Currently Web Developer at **Octopus Technologies**, and freelancing under **Patineb** (Innovative Digital Design &amp; Maintenance).
 
@@ -96,7 +96,7 @@ Currently Web Developer at **Octopus Technologies**, and freelancing under **Pat
 
 Open to freelance projects and collaborations — WordPress work, custom applications, or long-term maintenance.
 
-- **Portfolio :** [lp-portfolio.klystrr.app](https://lp-portfolio.klystrr.app/)
+- **Portfolio :** [getklyk.io/UfAVJvi](https://getklyk.io/UfAVJvi/)
 - **LinkedIn :** [patrick-longchy](https://linkedin.com/in/patrick-longchy)
 - **Email :** patrick19work@gmail.com
 
